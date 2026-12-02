@@ -1523,17 +1523,6 @@
           "balance": 0.0
         },
         {
-          "address": "0x28DA3DdE285D8F1f87B2D858f89961Bb8B9Af180",
-          "net_flow": 482731.79,
-          "tx_count": 19,
-          "gross_inflow": 483796.26,
-          "gross_outflow": 1064.47,
-          "latest_tx_hash": "0x0a49445b51314c2f19647a4b49134d4f54b06dd7fd993cbca4837940f6dfd86d",
-          "latest_tx_timestamp": 1787301578,
-          "latest_tx_chain": "berachain",
-          "balance": 98.51
-        },
-        {
           "address": "0xA6e3475e2d4A9937b61be131407598ed188b54f3",
           "net_flow": 424214.09,
           "tx_count": 5,
@@ -3150,14 +3139,6 @@
           "balance": 0.0
         },
         {
-          "address": "0x28DA3DdE285D8F1f87B2D858f89961Bb8B9Af180",
-          "net_flow": 482731.79,
-          "tx_count": 19,
-          "gross_inflow": 483796.26,
-          "gross_outflow": 1064.47,
-          "balance": 98.51
-        },
-        {
           "address": "0x1dAD577819BBcE4625d2fda4F169c326354f9478",
           "net_flow": 0.0,
           "tx_count": 4,
@@ -3862,13 +3843,6 @@
           "gross_outflow": 1126.81
         },
         {
-          "address": "0x28da3dde285d8f1f87b2d858f89961bb8b9af180",
-          "net_flow": 482731.79,
-          "tx_count": 19,
-          "gross_inflow": 483796.26,
-          "gross_outflow": 1064.47
-        },
-        {
           "address": "0x1dad577819bbce4625d2fda4f169c326354f9478",
           "net_flow": 0.0,
           "tx_count": 4,
@@ -4376,17 +4350,6 @@
           "latest_tx_timestamp": 1770660804,
           "latest_tx_chain": "berachain",
           "balance": 552200.06
-        },
-        {
-          "address": "0x28DA3DdE285D8F1f87B2D858f89961Bb8B9Af180",
-          "net_flow": 614354.71,
-          "tx_count": 104,
-          "gross_inflow": 615852.87,
-          "gross_outflow": 1498.16,
-          "latest_tx_hash": "0x0a49445b51314c2f19647a4b49134d4f54b06dd7fd993cbca4837940f6dfd86d",
-          "latest_tx_timestamp": 1787301578,
-          "latest_tx_chain": "berachain",
-          "balance": 98.51
         },
         {
           "address": "0xd47F5A2bF688999017163f4Da7f39159650D7133",
@@ -8700,15 +8663,6 @@
         "held": 0.0,
         "claim_remaining": 0,
         "bought_extra": 0
-      },
-      {
-        "address": "0x28da3dde285d8f1f87b2d858f89961bb8b9af180",
-        "claimed": 43512.98,
-        "exercised": 43512.98,
-        "outflow": 0.0,
-        "held": 98.51,
-        "claim_remaining": 0,
-        "bought_extra": 570743.21
       },
       {
         "address": "0x1b72bac3772050fdcaf468cce7e20deb3cb02d89",
@@ -36031,15 +35985,6 @@
           "bought_extra": 0
         },
         {
-          "address": "0x28da3dde285d8f1f87b2d858f89961bb8b9af180",
-          "claimed": 565.89,
-          "exercised": 565.89,
-          "outflow": 0.0,
-          "held": 98.51,
-          "claim_remaining": 0,
-          "bought_extra": 482910.57
-        },
-        {
           "address": "0x4f5f9db14e195484cf7790fd3946cf6e66a166b0",
           "claimed": 559.04,
           "exercised": 0,
@@ -40103,15 +40048,6 @@
           "held": 0.0,
           "claim_remaining": 0,
           "bought_extra": 0
-        },
-        {
-          "address": "0x28da3dde285d8f1f87b2d858f89961bb8b9af180",
-          "claimed": 43512.98,
-          "exercised": 43512.98,
-          "outflow": 0.0,
-          "held": 98.51,
-          "claim_remaining": 0,
-          "bought_extra": 570743.21
         },
         {
           "address": "0x1b72bac3772050fdcaf468cce7e20deb3cb02d89",
@@ -72899,19 +72835,6 @@
         "transfer_ledger"
       ],
       "rank": 1026
-    },
-    {
-      "address": "0x28da3dde285d8f1f87b2d858f89961bb8b9af180",
-      "balance": 98.51,
-      "sources": [
-        "odolo_claims",
-        "odolo_exercisers",
-        "previous_odolo_claimers",
-        "previous_odolo_flows",
-        "transfer_ledger",
-        "vedolo_odolo_route"
-      ],
-      "rank": 1027
     },
     {
       "address": "0x6bc0ea9f0fdbbaaf1055506a8c5dcd750ee3a8ca",
